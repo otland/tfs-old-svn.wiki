@@ -1,5 +1,3 @@
-# How to checkout private SVN revisions of TFS
-
 ## Example: If want to check out revision 3777:
 
 1. Clone this repository: ```git clone https://github.com/DSpeichert/tfs.git```
