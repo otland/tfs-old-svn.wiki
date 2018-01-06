@@ -21,3 +21,11 @@ Checkout commit by svn revision:
 ```bash
 git reset --hard `git log --grep="trunk@3780" --oneline | cut -f 1 -d ' '`
 ```
+
+## Fixing compilation issues
+
+```bash
+sed -i 's/it->leaf()/it->path().filename().string()/g' *.cpp
+sed -i 's/#define BOOST_FILESYSTEM_VERSION 2/#define BOOST_FILESYSTEM_VERSION 3/g' definitions.h
+sed -i 's/  -lxml2$/ -lxml2 -lpthread/' Makefile
+```
