@@ -1,6 +1,6 @@
 ## Example: If want to check out revision 3777:
 
-1. Clone this repository: ```git clone https://github.com/DSpeichert/tfs.git```
+1. Clone this repository: ```git clone https://github.com/otland/tfs-old-svn.git```
 2. Enter the directory: ```cd tfs```
 3. Reset to the commit you want: ```git reset --hard `git log --grep="trunk@3780" --oneline | cut -f 1 -d ' '```
 
